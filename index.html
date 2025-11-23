@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Professional Skills 2025 | Portfolio Dashboard</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Syne:wght@400;500;700;800&display=swap" rel="stylesheet">
+    
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dark: '#322D29',
+                        wine: '#72383D',
+                        mocha: '#AC9C8D',
+                        beige: '#D1C7BD',
+                        lightgrey: '#D9D9D9',
+                        cream: '#EFE9E1',
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                        display: ['Syne', 'sans-serif'],
+                        head: ['Fjord One', 'sans-serif'],
+                    },
+                    animation: {
+                        'marquee': 'marquee 25s linear infinite',
+                        'spin-slow': 'spin 12s linear infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        marquee: {
+                            '0%': { transform: 'translateX(0%)' },
+                            '100%': { transform: 'translateX(-100%)' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .reveal-section {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal-section.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .hover-lift {
+            transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .hover-lift:hover {
+            transform: translateY(-8px) scale(1.02);
+        }
+    </style>
+</head>
+<body class="bg-cream text-dark font-sans antialiased overflow-x-hidden">
+
+    <nav class="fixed top-6 left-1/2 -translate-x-1/2 z-50 bg-white/10 backdrop-blur-md border border-white/20 rounded-full px-6 py-3 flex items-center gap-6 shadow-xl">
+        <a href="#" class="font-display font-bold text-white hover:text-wine transition-colors">PORTFOLIO.</a>
+        <div class="h-4 w-px bg-white/20"></div>
+        <a href="#modules" class="text-sm font-medium text-white hover:text-wine transition-colors">Modules</a>
+        <a href="#about" class="text-sm font-medium text-white hover:text-wine transition-colors">About</a>
+    </nav>
+
+    <header class="min-h-screen relative flex items-center justify-center overflow-hidden bg-dark text-cream">
+        
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-wine opacity-20 rounded-full blur-[120px] animate-pulse"></div>
+        <div class="absolute top-10 left-10 w-32 h-32 border border-white/10 rounded-full animate-float"></div>
+        <div class="absolute bottom-20 right-20 w-48 h-48 border border-white/5 rounded-full animate-spin-slow"></div>
+
+        <div class="relative z-10 text-center max-w-4xl px-6">
+            <div class="mb-8 inline-flex items-center gap-3 bg-white/5 border border-white/10 px-6 py-2 rounded-full backdrop-blur-md">
+                <span class="w-2 h-2 bg-green-400 rounded-full animate-pulse"></span>
+                <span class="text-sm uppercase tracking-widest font-bold text-mocha">Student ID: SA24610195</span>
+            </div>
+            
+            <h1 class="font-head font-extrabold text-6xl md:text-6xl lg:text-6xl leading-[0.9] mb-8 tracking-tight">
+                Professional <br/>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-beige via-white to-mocha italic">Skills</span> <br/>
+                2025 Portfolio.
+            </h1>
+            
+            <p class="text-2xl md:text-3xl text-white/90 font-light font-display mb-12">
+                W.A.S.N.D. Wickramaarachchi
+            </p>
+            
+            <div class="flex justify-center gap-4">
+                <a href="#modules" class="inline-flex items-center gap-3 bg-wine text-white px-8 py-4 rounded-full font-bold hover:bg-mocha transition-all duration-300 hover:scale-105 shadow-lg shadow-wine/20">
+                    View Modules <i class="ri-arrow-down-line"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="bg-mocha text-dark py-4 overflow-hidden whitespace-nowrap border-y border-dark/10">
+        <div class="inline-block animate-marquee">
+            <span class="font-display font-bold text-2xl mx-8">COMMUNICATION</span> • 
+            <span class="font-display font-bold text-2xl mx-8">LEADERSHIP</span> • 
+            <span class="font-display font-bold text-2xl mx-8">ETIQUETTE</span> • 
+            <span class="font-display font-bold text-2xl mx-8">RESEARCH</span> • 
+            <span class="font-display font-bold text-2xl mx-8">COMMUNICATION</span> • 
+            <span class="font-display font-bold text-2xl mx-8">LEADERSHIP</span> • 
+            <span class="font-display font-bold text-2xl mx-8">ETIQUETTE</span> • 
+            <span class="font-display font-bold text-2xl mx-8">RESEARCH</span> • 
+            <span class="font-display font-bold text-2xl mx-8">COMMUNICATION</span> • 
+            <span class="font-display font-bold text-2xl mx-8">LEADERSHIP</span> • 
+        </div>
+    </div>
+
+    <section id="modules" class="py-24 px-6 md:px-12 lg:px-24 bg-cream">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 reveal-section">
+                <span class="text-wine uppercase tracking-widest font-bold text-sm">Curriculum</span>
+                <h2 class="font-display font-bold text-5xl mt-2 text-dark">Course Modules</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <a href="html/cv.html" class="group block bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 reveal-section">
+                    <div class="h-48 bg-dark p-8 flex flex-col justify-between relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-32 h-32 bg-white/5 rounded-full -mr-10 -mt-10"></div>
+                        <span class="bg-white/10 text-white w-fit px-3 py-1 rounded-full text-xs font-bold">Lecture 02</span>
+                        <i class="ri-file-user-line text-5xl text-mocha opacity-50 group-hover:opacity-100 group-hover:scale-110 transition-all duration-500 absolute bottom-4 right-4"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-display font-bold text-2xl mb-2 text-dark group-hover:text-wine transition-colors">Effective CV</h3>
+                        <p class="text-dark/60 text-sm mb-4">Crafting a strong, modern professional curriculum vitae.</p>
+                        <span class="text-wine font-bold text-sm flex items-center gap-2">View Guide <i class="ri-arrow-right-line transition-transform group-hover:translate-x-1"></i></span>
+                    </div>
+                </a>
+
+                <a href="html/reasearch.html" class="group block bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 reveal-section" style="transition-delay: 100ms;">
+                    <div class="h-48 bg-wine p-8 flex flex-col justify-between relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-32 h-32 bg-white/5 rounded-full -mr-10 -mt-10"></div>
+                        <span class="bg-white/10 text-white w-fit px-3 py-1 rounded-full text-xs font-bold">Lecture 03</span>
+                        <i class="ri-microscope-line text-5xl text-beige opacity-50 group-hover:opacity-100 group-hover:scale-110 transition-all duration-500 absolute bottom-4 right-4"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-display font-bold text-2xl mb-2 text-dark group-hover:text-wine transition-colors">Research Skills</h3>
+                        <p class="text-dark/60 text-sm mb-4">Mastering the 4 Cs and crafting perfect titles.</p>
+                        <span class="text-wine font-bold text-sm flex items-center gap-2">View Guide <i class="ri-arrow-right-line transition-transform group-hover:translate-x-1"></i></span>
+                    </div>
+                </a>
+
+                <a href="html/email.html" class="group block bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 reveal-section" style="transition-delay: 200ms;">
+                    <div class="h-48 bg-mocha p-8 flex flex-col justify-between relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-32 h-32 bg-white/5 rounded-full -mr-10 -mt-10"></div>
+                        <span class="bg-white/10 text-dark w-fit px-3 py-1 rounded-full text-xs font-bold">Lecture 04</span>
+                        <i class="ri-chat-smile-3-line text-5xl text-white opacity-50 group-hover:opacity-100 group-hover:scale-110 transition-all duration-500 absolute bottom-4 right-4"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-display font-bold text-2xl mb-2 text-dark group-hover:text-wine transition-colors">Email & Phone</h3>
+                        <p class="text-dark/60 text-sm mb-4">Etiquette for professional digital and verbal communication.</p>
+                        <span class="text-wine font-bold text-sm flex items-center gap-2">View Guide <i class="ri-arrow-right-line transition-transform group-hover:translate-x-1"></i></span>
+                    </div>
+                </a>
+
+                <a href="html/dine.html" class="group block bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 reveal-section">
+                    <div class="h-48 bg-beige p-8 flex flex-col justify-between relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-32 h-32 bg-white/20 rounded-full -mr-10 -mt-10"></div>
+                        <span class="bg-white/40 text-dark w-fit px-3 py-1 rounded-full text-xs font-bold">Lecture 05</span>
+                        <i class="ri-restaurant-2-line text-5xl text-wine opacity-50 group-hover:opacity-100 group-hover:scale-110 transition-all duration-500 absolute bottom-4 right-4"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-display font-bold text-2xl mb-2 text-dark group-hover:text-wine transition-colors">Dining Etiquette</h3>
+                        <p class="text-dark/60 text-sm mb-4">Table manners, silent signals, and dining protocols.</p>
+                        <span class="text-wine font-bold text-sm flex items-center gap-2">View Guide <i class="ri-arrow-right-line transition-transform group-hover:translate-x-1"></i></span>
+                    </div>
+                </a>
+
+                <a href="html/proposal.html" class="group block bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 reveal-section" style="transition-delay: 100ms;">
+                    <div class="h-48 bg-dark p-8 flex flex-col justify-between relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-32 h-32 bg-white/5 rounded-full -mr-10 -mt-10"></div>
+                        <span class="bg-white/10 text-white w-fit px-3 py-1 rounded-full text-xs font-bold">Lecture 06</span>
+                        <i class="ri-file-paper-2-line text-5xl text-mocha opacity-50 group-hover:opacity-100 group-hover:scale-110 transition-all duration-500 absolute bottom-4 right-4"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-display font-bold text-2xl mb-2 text-dark group-hover:text-wine transition-colors">Project Proposal</h3>
+                        <p class="text-dark/60 text-sm mb-4">Writing persuasive documents to win project approval.</p>
+                        <span class="text-wine font-bold text-sm flex items-center gap-2">View Guide <i class="ri-arrow-right-line transition-transform group-hover:translate-x-1"></i></span>
+                    </div>
+                </a>
+
+                <a href="html/emotional.html" class="group block bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 reveal-section" style="transition-delay: 200ms;">
+                    <div class="h-48 bg-wine p-8 flex flex-col justify-between relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-32 h-32 bg-white/5 rounded-full -mr-10 -mt-10"></div>
+                        <span class="bg-white/10 text-white w-fit px-3 py-1 rounded-full text-xs font-bold">Lecture 07</span>
+                        <i class="ri-brain-line text-5xl text-beige opacity-50 group-hover:opacity-100 group-hover:scale-110 transition-all duration-500 absolute bottom-4 right-4"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-display font-bold text-2xl mb-2 text-dark group-hover:text-wine transition-colors">Emotional Intelligence</h3>
+                        <p class="text-dark/60 text-sm mb-4">Understanding feelings, empathy, and social skills.</p>
+                        <span class="text-wine font-bold text-sm flex items-center gap-2">View Guide <i class="ri-arrow-right-line transition-transform group-hover:translate-x-1"></i></span>
+                    </div>
+                </a>
+
+                <a href="html/survival.html" class="group block bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 reveal-section">
+                    <div class="h-48 bg-mocha p-8 flex flex-col justify-between relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-32 h-32 bg-white/5 rounded-full -mr-10 -mt-10"></div>
+                        <span class="bg-white/10 text-dark w-fit px-3 py-1 rounded-full text-xs font-bold">Guide 08</span>
+                        <i class="ri-compass-3-line text-5xl text-white opacity-50 group-hover:opacity-100 group-hover:scale-110 transition-all duration-500 absolute bottom-4 right-4"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-display font-bold text-2xl mb-2 text-dark group-hover:text-wine transition-colors">Survival Task</h3>
+                        <p class="text-dark/60 text-sm mb-4">Teamwork and decision making in a crisis scenario.</p>
+                        <span class="text-wine font-bold text-sm flex items-center gap-2">View Guide <i class="ri-arrow-right-line transition-transform group-hover:translate-x-1"></i></span>
+                    </div>
+                </a>
+
+                <a href="html/meetings.html" class="group block bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 reveal-section" style="transition-delay: 100ms;">
+                    <div class="h-48 bg-beige p-8 flex flex-col justify-between relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-32 h-32 bg-white/20 rounded-full -mr-10 -mt-10"></div>
+                        <span class="bg-white/40 text-dark w-fit px-3 py-1 rounded-full text-xs font-bold">Guide 09</span>
+                        <i class="ri-group-2-line text-5xl text-wine opacity-50 group-hover:opacity-100 group-hover:scale-110 transition-all duration-500 absolute bottom-4 right-4"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-display font-bold text-2xl mb-2 text-dark group-hover:text-wine transition-colors">Meetings</h3>
+                        <p class="text-dark/60 text-sm mb-4">Facilitating and conducting effective meetings.</p>
+                        <span class="text-wine font-bold text-sm flex items-center gap-2">View Guide <i class="ri-arrow-right-line transition-transform group-hover:translate-x-1"></i></span>
+                    </div>
+                </a>
+
+                <a href="html/englishDay.html" class="group block bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 reveal-section" style="transition-delay: 200ms;">
+                    <div class="h-48 bg-dark p-8 flex flex-col justify-between relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-32 h-32 bg-white/5 rounded-full -mr-10 -mt-10"></div>
+                        <span class="bg-white/10 text-white w-fit px-3 py-1 rounded-full text-xs font-bold">Guide 10</span>
+                        <i class="ri-brush-3-line text-5xl text-mocha opacity-50 group-hover:opacity-100 group-hover:scale-110 transition-all duration-500 absolute bottom-4 right-4"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-display font-bold text-2xl mb-2 text-dark group-hover:text-wine transition-colors">English Day</h3>
+                        <p class="text-dark/60 text-sm mb-4">Community project and Mirror Wall activity.</p>
+                        <span class="text-wine font-bold text-sm flex items-center gap-2">View Guide <i class="ri-arrow-right-line transition-transform group-hover:translate-x-1"></i></span>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-cream py-12 text-center border-t border-white/10">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="font-display font-bold text-3xl mb-6 text-mocha">Thank You</h2>
+            <p class="text-xl font-light leading-relaxed mb-8 text-white/80">
+                "Thank you for reaching out to my portfolio. It represents my journey through the Professional Skills module in 2025."
+            </p>
+            <div class="mt-8 text-xs text-white/20 font-bold uppercase tracking-widest">
+                © 2025 W.A.S.N.D. Wickramaarachchi | SA24610195
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.15,
+                rootMargin: "0px"
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, observerOptions);
+
+            const revealElements = document.querySelectorAll('.reveal-section');
+            revealElements.forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>      

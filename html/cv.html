@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crafting an Effective CV | Color Block Edition</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Syne:wght@400;500;700;800&display=swap" rel="stylesheet">
+    
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dark: '#322D29',
+                        wine: '#72383D',
+                        mocha: '#AC9C8D',
+                        beige: '#D1C7BD',
+                        lightgrey: '#D9D9D9',
+                        cream: '#EFE9E1',
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                        display: ['Syne', 'sans-serif'],
+                    },
+                    animation: {
+                        'marquee': 'marquee 25s linear infinite',
+                        'spin-slow': 'spin 12s linear infinite',
+                    },
+                    keyframes: {
+                        marquee: {
+                            '0%': { transform: 'translateX(0%)' },
+                            '100%': { transform: 'translateX(-100%)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .reveal-section {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal-section.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .hover-lift {
+            transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .hover-lift:hover {
+            transform: translateY(-8px) scale(1.02);
+        }
+    </style>
+</head>
+<body class="bg-cream text-dark font-sans antialiased overflow-x-hidden">
+
+    <nav class="fixed top-6 left-1/2 -translate-x-1/2 z-50 bg-white/10 backdrop-blur-md border border-white/20 rounded-full px-6 py-3 flex items-center gap-6 shadow-xl">
+        <a href="#" class="font-display font-bold text-dark hover:text-wine transition-colors">Lesson 2</a>
+        <div class="h-4 w-px bg-dark/20"></div>
+        <a href="#basics" class="text-sm font-medium hover:text-wine transition-colors">Basics</a>
+        <a href="#components" class="text-sm font-medium hover:text-wine transition-colors">Components</a>
+        <a href="#tips" class="text-sm font-medium hover:text-wine transition-colors">Tips</a>
+    </nav>
+
+    <header class="min-h-screen grid lg:grid-cols-2 relative overflow-hidden">
+        <div class="bg-dark text-cream flex flex-col justify-center p-12 lg:p-24 relative z-10">
+            <div class="mb-6 inline-block">
+                <span class="bg-mocha text-dark px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Professional Skills</span>
+            </div>
+            <h1 class="font-display font-extrabold text-6xl md:text-7xl leading-[0.9] mb-8">
+                Crafting an <br/>
+                <span class="text-beige italic">Effective</span> <br/>
+                CV.
+            </h1>
+            <p class="text-lg text-white/60 max-w-md font-light leading-relaxed">
+                A CV is a document that presents your work experience, education, achievements, and skills to showcase that you are qualified.
+            </p>
+            <div class="mt-12">
+                <a href="#basics" class="inline-flex items-center gap-2 bg-cream text-dark px-8 py-4 rounded-lg font-bold hover:bg-wine hover:text-cream transition-all duration-300">
+                    Start Learning <i class="ri-arrow-down-line"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="bg-wine flex items-center justify-center relative overflow-hidden p-12 lg:p-24">
+            <div class="absolute w-[150%] h-[150%] border-[100px] border-white/5 rounded-full animate-spin-slow"></div>
+            
+            <div class="relative z-10 text-center">
+                <div class="bg-cream/10 backdrop-blur-sm border border-cream/20 p-8 rounded-2xl max-w-md mx-auto hover:bg-cream/20 transition-all duration-500 cursor-default hover-lift">
+                    <i class="ri-briefcase-4-fill text-5xl text-beige mb-6 block"></i>
+                    <h2 class="font-display text-3xl font-bold text-cream mb-4">The Goal</h2>
+                    <p class="text-beige/90">
+                        "The main purpose is to showcase that you are qualified and suitable to get the job."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="bg-mocha text-dark py-4 overflow-hidden whitespace-nowrap border-y border-dark/10">
+        <div class="inline-block animate-marquee">
+            <span class="font-display font-bold text-2xl mx-8">CREATIVE</span> • 
+            <span class="font-display font-bold text-2xl mx-8">STRONG</span> • 
+            <span class="font-display font-bold text-2xl mx-8">TARGETED</span> • 
+            <span class="font-display font-bold text-2xl mx-8">EFFECTIVE</span> • 
+            <span class="font-display font-bold text-2xl mx-8">CREATIVE</span> • 
+            <span class="font-display font-bold text-2xl mx-8">STRONG</span> • 
+            <span class="font-display font-bold text-2xl mx-8">TARGETED</span> • 
+            <span class="font-display font-bold text-2xl mx-8">EFFECTIVE</span> • 
+            <span class="font-display font-bold text-2xl mx-8">CREATIVE</span> • 
+            <span class="font-display font-bold text-2xl mx-8">STRONG</span> • 
+        </div>
+    </div>
+
+    <section id="basics" class="py-24 px-6 md:px-12 lg:px-24 bg-cream">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-12 gap-12">
+                <div class="lg:col-span-5 reveal-section">
+                    <h2 class="font-display font-bold text-5xl text-wine mb-8">What is a CV?</h2>
+                    <p class="text-xl text-dark/70 mb-8 leading-relaxed">
+                        A well-prepared, creative, and strong CV will increase the chance of being invited to an interview by making a strong first impression. It stands out from other CVs.
+                    </p>
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border-l-4 border-mocha">
+                        <h4 class="font-bold text-dark text-lg mb-2">Making a Positive First Impression</h4>
+                        <p class="text-dark/60 text-sm mb-4">Your CV is the first thing the employer reviews. Keep it:</p>
+                        <ul class="space-y-2 text-sm text-dark/80 font-medium">
+                            <li class="flex items-center gap-2"><i class="ri-check-line text-wine"></i> Clear formatting</li>
+                            <li class="flex items-center gap-2"><i class="ri-check-line text-wine"></i> Well organized</li>
+                            <li class="flex items-center gap-2"><i class="ri-check-line text-wine"></i> Free from errors</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 grid md:grid-cols-2 gap-6">
+                    <div class="bg-dark p-8 rounded-3xl text-cream hover-lift reveal-section" style="transition-delay: 100ms;">
+                        <i class="ri-search-eye-line text-4xl text-mocha mb-4"></i>
+                        <h3 class="font-display font-bold text-2xl mb-2">Importance of Research</h3>
+                        <p class="text-white/60 text-sm mb-4">Researching about the company and job helps you to:</p>
+                        <ul class="list-disc list-inside text-white/50 text-sm space-y-1">
+                            <li>Identify employer requirements</li>
+                            <li>Understand important keywords</li>
+                            <li>Highlight relevant strengths</li>
+                        </ul>
+                    </div>
+                    <div class="bg-mocha p-8 rounded-3xl text-dark hover-lift reveal-section" style="transition-delay: 200ms;">
+                        <i class="ri-magic-line text-4xl text-white mb-4"></i>
+                        <h3 class="font-display font-bold text-2xl mb-2">Tailoring Your CV</h3>
+                        <p class="text-dark/80 text-sm mb-4">One CV is not suitable for every job. Adjust based on:</p>
+                        <ul class="list-disc list-inside text-dark/70 text-sm space-y-1">
+                            <li>The job role</li>
+                            <li>Required skills</li>
+                            <li>Company requirements</li>
+                        </ul>
+                    </div>
+                    <div class="md:col-span-2 bg-beige p-8 rounded-3xl text-dark hover-lift reveal-section" style="transition-delay: 300ms;">
+                        <div class="flex flex-col md:flex-row items-center gap-6">
+                            <div class="bg-white p-4 rounded-2xl shadow-sm">
+                                <i class="ri-layout-masonry-line text-3xl text-wine"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-display font-bold text-2xl mb-2">Structure & Formatting</h3>
+                                <p class="text-dark/70">A strong CV should have few details to make it easier to understand. Use clear layouts, headings, bullet points, and appropriate fonts. Maintain formatting consistency.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="components" class="py-24 px-6 md:px-12 lg:px-24 bg-dark text-cream">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 reveal-section">
+                <span class="text-mocha uppercase tracking-widest font-bold text-sm">The Anatomy</span>
+                <h2 class="font-display font-bold text-5xl mt-2 text-white">Essential Components</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[minmax(200px,auto)]">
+                
+                <div class="bg-wine p-8 rounded-3xl reveal-section hover-lift flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-display font-bold text-2xl mb-2">Personal Info</h3>
+                        <ul class="text-white/70 text-sm space-y-1">
+                            <li>• Full name</li>
+                            <li>• Phone & Email</li>
+                            <li>• Location</li>
+                            <li>• LinkedIn & Portfolio</li>
+                        </ul>
+                    </div>
+                    <div class="mt-4 flex gap-2">
+                        <span class="bg-white/20 p-2 rounded-lg"><i class="ri-user-line"></i></span>
+                        <span class="bg-white/20 p-2 rounded-lg"><i class="ri-linkedin-fill"></i></span>
+                    </div>
+                </div>
+
+                <div class="md:col-span-2 bg-mocha p-8 rounded-3xl reveal-section hover-lift text-dark flex flex-col justify-center relative overflow-hidden group">
+                    <i class="ri-double-quotes-r absolute -right-4 -bottom-4 text-9xl text-white/20 group-hover:rotate-12 transition-transform"></i>
+                    <h3 class="font-display font-bold text-2xl mb-3">Professional Summary</h3>
+                    <p class="text-dark/80 text-lg max-w-lg font-medium">
+                        A short paragraph about your career goals, key strengths, and why you’re a strong candidate. Ensure it matches the job requirements.
+                    </p>
+                </div>
+
+                <div class="md:row-span-2 bg-lightgrey text-dark p-8 rounded-3xl reveal-section hover-lift">
+                    <div class="w-12 h-12 bg-dark text-white rounded-xl flex items-center justify-center mb-6 text-xl">
+                        <i class="ri-briefcase-line"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-3xl mb-4">Work Experience</h3>
+                    <p class="text-dark/70 mb-6">List of relevant job experience.</p>
+                    
+                    <div class="space-y-4">
+                        <div class="bg-white p-4 rounded-xl shadow-sm border-l-4 border-wine">
+                            <div class="text-xs text-gray-400 uppercase">Details</div>
+                            <div class="font-bold text-sm">Job Title, Company, Location</div>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm border-l-4 border-mocha">
+                            <div class="text-xs text-gray-400 uppercase">Timeline</div>
+                            <div class="font-bold text-sm">Dates of Employment</div>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm border-l-4 border-dark">
+                            <div class="text-xs text-gray-400 uppercase">Content</div>
+                            <div class="font-bold text-sm">Responsibilities & Accomplishments</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-cream text-dark p-8 rounded-3xl reveal-section hover-lift">
+                    <h3 class="font-display font-bold text-2xl mb-2">Education</h3>
+                    <p class="text-dark/70 text-sm mb-4">List most recent qualification first.</p>
+                    <ul class="text-dark/70 text-sm list-disc list-inside">
+                        <li>Degree</li>
+                        <li>University/College</li>
+                        <li>Graduation Year</li>
+                    </ul>
+                    <i class="ri-graduation-cap-fill text-4xl text-wine mt-4 block"></i>
+                </div>
+
+                <div class="bg-beige text-dark p-8 rounded-3xl reveal-section hover-lift">
+                    <h3 class="font-display font-bold text-2xl mb-2">Skills</h3>
+                    <p class="text-dark/70 text-sm mb-4">Be honest about your skill level.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-dark text-white text-xs px-2 py-1 rounded">Technical</span>
+                        <span class="bg-wine text-white text-xs px-2 py-1 rounded">Communication</span>
+                        <span class="bg-mocha text-white text-xs px-2 py-1 rounded">Leadership</span>
+                    </div>
+                </div>
+
+                <div class="md:col-span-3 bg-dark border border-white/20 p-8 rounded-3xl reveal-section hover-lift flex items-center justify-between">
+                    <div>
+                        <h3 class="font-display font-bold text-2xl mb-1 text-cream">Achievements & Awards</h3>
+                        <p class="text-white/50 text-sm">Add any awards, recognitions, or certificates supporting your application.</p>
+                    </div>
+                    <i class="ri-trophy-line text-4xl text-mocha"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tips" class="py-24 px-6 md:px-12 lg:px-24 bg-wine text-cream relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
+             <svg viewBox="0 0 100 100" preserveAspectRatio="none" class="w-full h-full">
+                 <path d="M0 100 C 20 0 50 0 100 100 Z" fill="#EFE9E1" />
+             </svg>
+        </div>
+
+        <div class="max-w-4xl mx-auto text-center relative z-10 reveal-section">
+            <h2 class="font-display font-bold text-5xl mb-12">Avoid Common Mistakes</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8 text-left">
+                <div class="bg-dark/20 backdrop-blur-lg border border-white/10 p-8 rounded-2xl hover:bg-dark/40 transition-colors">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="bg-red-500/20 text-red-300 p-2 rounded-lg"><i class="ri-close-line text-xl"></i></div>
+                        <h4 class="font-bold text-xl">Grammar & Spelling</h4>
+                    </div>
+                    <p class="text-white/70 text-sm">Always check for spelling and grammar mistakes.</p>
+                </div>
+
+                <div class="bg-dark/20 backdrop-blur-lg border border-white/10 p-8 rounded-2xl hover:bg-dark/40 transition-colors">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="bg-red-500/20 text-red-300 p-2 rounded-lg"><i class="ri-close-line text-xl"></i></div>
+                        <h4 class="font-bold text-xl">Outdated Info</h4>
+                    </div>
+                    <p class="text-white/70 text-sm">Avoid adding irrelevant or outdated information.</p>
+                </div>
+
+                <div class="bg-dark/20 backdrop-blur-lg border border-white/10 p-8 rounded-2xl hover:bg-dark/40 transition-colors">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="bg-red-500/20 text-red-300 p-2 rounded-lg"><i class="ri-close-line text-xl"></i></div>
+                        <h4 class="font-bold text-xl">Long Paragraphs</h4>
+                    </div>
+                    <p class="text-white/70 text-sm">Keep content concise. Don't use long blocks of text.</p>
+                </div>
+
+                <div class="bg-dark/20 backdrop-blur-lg border border-white/10 p-8 rounded-2xl hover:bg-dark/40 transition-colors">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="bg-red-500/20 text-red-300 p-2 rounded-lg"><i class="ri-close-line text-xl"></i></div>
+                        <h4 class="font-bold text-xl">Lack of Consistency</h4>
+                    </div>
+                    <p class="text-white/70 text-sm">Format everything uniformly throughout the document.</p>
+                </div>
+            </div>
+
+            <div class="mt-20 pt-12 border-t border-white/10 reveal-section">
+                <h2 class="font-display font-bold text-3xl mb-6 text-cream">Personal Reflection</h2>
+                <p class="text-2xl text-beige/90 font-light max-w-3xl mx-auto leading-relaxed italic">
+                    "I learned a well-prepared CV is a powerful tool when searching for a job. A CV should be error-free, and tailored for each job. I know how to present my skills, experience, and education according to employers needs increasing the chance of getting the job. A strong CV can improve my chances of getting an interview."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-beige text-dark py-12 text-center">
+        <h2 class="font-display font-bold text-3xl mb-6">SA24610195 PS</h2>
+        <p class="max-w-md mx-auto text-dark/70 mb-8">
+"Thank you for reaching out to my portfolio. It represents my journey through the Professional Skills module in 2025."        </p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.15,
+                rootMargin: "0px"
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, observerOptions);
+
+            const revealElements = document.querySelectorAll('.reveal-section');
+            revealElements.forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>

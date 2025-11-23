@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Research Skills | Color Block Edition</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Syne:wght@400;500;700;800&display=swap" rel="stylesheet">
+    
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dark: '#322D29',
+                        wine: '#72383D',
+                        mocha: '#AC9C8D',
+                        beige: '#D1C7BD',
+                        lightgrey: '#D9D9D9',
+                        cream: '#EFE9E1',
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                        display: ['Syne', 'sans-serif'],
+                    },
+                    animation: {
+                        'marquee': 'marquee 25s linear infinite',
+                        'spin-slow': 'spin 12s linear infinite',
+                    },
+                    keyframes: {
+                        marquee: {
+                            '0%': { transform: 'translateX(0%)' },
+                            '100%': { transform: 'translateX(-100%)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .reveal-section {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal-section.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .hover-lift {
+            transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .hover-lift:hover {
+            transform: translateY(-8px) scale(1.02);
+        }
+    </style>
+</head>
+<body class="bg-cream text-dark font-sans antialiased overflow-x-hidden">
+
+    <nav class="fixed top-6 left-1/2 -translate-x-1/2 z-50 bg-white/10 backdrop-blur-md border border-white/20 rounded-full px-6 py-3 flex items-center gap-6 shadow-xl">
+        <a href="#" class="font-display font-bold text-dark hover:text-wine transition-colors">Lesson 3</a>
+        <div class="h-4 w-px bg-dark/20"></div>
+        <a href="#intro" class="text-sm font-medium hover:text-wine transition-colors">Intro</a>
+        <a href="#structure" class="text-sm font-medium hover:text-wine transition-colors">Structure</a>
+        <a href="#tips" class="text-sm font-medium hover:text-wine transition-colors">The 4 Cs</a>
+    </nav>
+
+    <header id="intro" class="min-h-screen grid lg:grid-cols-2 relative overflow-hidden">
+        <div class="bg-dark text-cream flex flex-col justify-center p-12 lg:p-24 relative z-10">
+            <div class="mb-6 inline-block">
+                <span class="bg-mocha text-dark px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Professional Skills</span>
+            </div>
+            <h1 class="font-display font-extrabold text-6xl md:text-7xl leading-[0.9] mb-8">
+                Mastering <br/>
+                <span class="text-beige italic">Research</span> <br/>
+                Skills.
+            </h1>
+            <p class="text-lg text-white/60 max-w-md font-light leading-relaxed">
+                Research is a careful and organized process to find answers to problems or to understand a topic better.
+            </p>
+            <div class="mt-12">
+                <a href="#basics" class="inline-flex items-center gap-2 bg-cream text-dark px-8 py-4 rounded-lg font-bold hover:bg-wine hover:text-cream transition-all duration-300">
+                    Start Learning <i class="ri-arrow-down-line"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="bg-wine flex items-center justify-center relative overflow-hidden p-12 lg:p-24">
+            <div class="absolute w-[150%] h-[150%] border-[100px] border-white/5 rounded-full animate-spin-slow"></div>
+            
+            <div class="relative z-10 text-center">
+                <div class="bg-cream/10 backdrop-blur-sm border border-cream/20 p-8 rounded-2xl max-w-md mx-auto hover:bg-cream/20 transition-all duration-500 cursor-default hover-lift">
+                    <i class="ri-search-2-line text-5xl text-beige mb-6 block"></i>
+                    <h2 class="font-display text-3xl font-bold text-cream mb-4">Discover the Truth</h2>
+                    <p class="text-beige/90">
+                        "Research is important since it helps to discover the truth, solve problems, and create new ideas."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="bg-mocha text-dark py-4 overflow-hidden whitespace-nowrap border-y border-dark/10">
+        <div class="inline-block animate-marquee">
+            <span class="font-display font-bold text-2xl mx-8">CLEAR</span> • 
+            <span class="font-display font-bold text-2xl mx-8">COMPLETE</span> • 
+            <span class="font-display font-bold text-2xl mx-8">CORRECT</span> • 
+            <span class="font-display font-bold text-2xl mx-8">CONCISE</span> • 
+            <span class="font-display font-bold text-2xl mx-8">CLEAR</span> • 
+            <span class="font-display font-bold text-2xl mx-8">COMPLETE</span> • 
+            <span class="font-display font-bold text-2xl mx-8">CORRECT</span> • 
+            <span class="font-display font-bold text-2xl mx-8">CONCISE</span> • 
+            <span class="font-display font-bold text-2xl mx-8">CLEAR</span> • 
+            <span class="font-display font-bold text-2xl mx-8">COMPLETE</span> • 
+        </div>
+    </div>
+
+    <section id="basics" class="py-24 px-6 md:px-12 lg:px-24 bg-cream">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-12 gap-12">
+                <div class="lg:col-span-5 reveal-section">
+                    <h2 class="font-display font-bold text-5xl text-wine mb-8">Introduction to Research</h2>
+                    <p class="text-xl text-dark/70 mb-8 leading-relaxed">
+                        Research mainly focuses on a systematic approach to gathering and analyzing information.
+                    </p>
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border-l-4 border-mocha">
+                        <h4 class="font-bold text-dark text-lg mb-4">Core Focus Areas</h4>
+                        <ul class="space-y-3 text-sm text-dark/80 font-medium">
+                            <li class="flex items-center gap-3"><span class="w-6 h-6 rounded-full bg-wine text-white flex items-center justify-center text-xs">1</span> Identify a question or problem</li>
+                            <li class="flex items-center gap-3"><span class="w-6 h-6 rounded-full bg-wine text-white flex items-center justify-center text-xs">2</span> Collect information</li>
+                            <li class="flex items-center gap-3"><span class="w-6 h-6 rounded-full bg-wine text-white flex items-center justify-center text-xs">3</span> Study and analyze information</li>
+                            <li class="flex items-center gap-3"><span class="w-6 h-6 rounded-full bg-wine text-white flex items-center justify-center text-xs">4</span> Make a conclusion</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 grid md:grid-cols-2 gap-6">
+                    <div class="bg-dark p-8 rounded-3xl text-cream hover-lift reveal-section" style="transition-delay: 100ms;">
+                        <i class="ri-lightbulb-flash-line text-4xl text-mocha mb-4"></i>
+                        <h3 class="font-display font-bold text-2xl mb-2">Why It Matters</h3>
+                        <p class="text-white/60 text-sm">It helps discover the truth, solve complex problems, and foster innovation through new ideas.</p>
+                    </div>
+                    <div class="bg-mocha p-8 rounded-3xl text-dark hover-lift reveal-section" style="transition-delay: 200ms;">
+                        <i class="ri-article-line text-4xl text-white mb-4"></i>
+                        <h3 class="font-display font-bold text-2xl mb-2">Professionalism</h3>
+                        <p class="text-dark/80 text-sm">A proper structure keeps the research organized, credible, and professional.</p>
+                    </div>
+                    <div class="md:col-span-2 bg-beige p-8 rounded-3xl text-dark hover-lift reveal-section" style="transition-delay: 300ms;">
+                        <div class="flex flex-col md:flex-row items-center gap-6">
+                            <div class="bg-white p-4 rounded-2xl shadow-sm">
+                                <i class="ri-text-spacing text-3xl text-wine"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-display font-bold text-2xl mb-2">Crafting the Perfect Title</h3>
+                                <p class="text-dark/70 mb-3">A research title is the first thing a reader sees. It should be:</p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="bg-dark text-white text-xs px-2 py-1 rounded">Clear</span>
+                                    <span class="bg-wine text-white text-xs px-2 py-1 rounded">Specific</span>
+                                    <span class="bg-mocha text-white text-xs px-2 py-1 rounded">Concise</span>
+                                    <span class="bg-white text-dark text-xs px-2 py-1 rounded">Reflects Content</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="structure" class="py-24 px-6 md:px-12 lg:px-24 bg-dark text-cream">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 reveal-section">
+                <span class="text-mocha uppercase tracking-widest font-bold text-sm">The Process</span>
+                <h2 class="font-display font-bold text-5xl mt-2 text-white">Structure of Research</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6 auto-rows-[minmax(180px,auto)]">
+                
+                <div class="md:col-span-2 bg-wine p-8 rounded-3xl reveal-section hover-lift">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="font-display font-bold text-2xl">Introduction</h3>
+                        <span class="bg-white/20 p-2 rounded-lg text-sm font-bold">01</span>
+                    </div>
+                    <p class="text-white/80">Explain what the research is about, why it is important, and what we are focusing on.</p>
+                </div>
+
+                <div class="md:col-span-2 bg-mocha p-8 rounded-3xl reveal-section hover-lift text-dark">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="font-display font-bold text-2xl">Literature Review</h3>
+                        <span class="bg-white/20 p-2 rounded-lg text-sm font-bold">02</span>
+                    </div>
+                    <p class="text-dark/80">Summarize existing information and theories from other researchers related to the topic.</p>
+                </div>
+
+                <div class="md:row-span-2 bg-lightgrey text-dark p-8 rounded-3xl reveal-section hover-lift">
+                    <div class="w-12 h-12 bg-dark text-white rounded-xl flex items-center justify-center mb-6 text-xl">
+                        <i class="ri-flask-line"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-3xl mb-4">Methodology</h3>
+                    <p class="text-dark/70 mb-6">Describe how the study was done and the methods used.</p>
+                    <div class="h-px bg-dark/10 w-full mb-6"></div>
+                    
+                    <h3 class="font-display font-bold text-2xl mb-2">Data Analysis</h3>
+                    <p class="text-dark/70">Explain about the information gathered during the process.</p>
+                </div>
+
+                <div class="md:col-span-2 bg-cream text-dark p-8 rounded-3xl reveal-section hover-lift">
+                    <div class="flex items-center gap-4 mb-2">
+                        <i class="ri-bar-chart-box-line text-2xl text-wine"></i>
+                        <h3 class="font-display font-bold text-2xl">Result</h3>
+                    </div>
+                    <p class="text-dark/70 text-sm">Present what the study discovered clearly and objectively.</p>
+                </div>
+
+                <div class="bg-beige text-dark p-8 rounded-3xl reveal-section hover-lift">
+                    <h3 class="font-display font-bold text-xl mb-2">Discussion</h3>
+                    <p class="text-dark/70 text-sm">Explain and interpret the results found.</p>
+                </div>
+
+                <div class="md:col-span-2 bg-dark border border-white/20 p-8 rounded-3xl reveal-section hover-lift">
+                    <h3 class="font-display font-bold text-2xl mb-2 text-cream">Conclusion</h3>
+                    <p class="text-white/60 text-sm">Summarize the whole research for future improvements and study.</p>
+                </div>
+
+                <div class="bg-wine p-8 rounded-3xl reveal-section hover-lift flex flex-col justify-center text-center">
+                    <i class="ri-book-mark-line text-4xl text-mocha mb-2 mx-auto"></i>
+                    <h3 class="font-display font-bold text-xl text-cream">Reference</h3>
+                    <p class="text-white/60 text-xs">List all sources used.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tips" class="py-24 px-6 md:px-12 lg:px-24 bg-wine text-cream relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
+             <svg viewBox="0 0 100 100" preserveAspectRatio="none" class="w-full h-full">
+                 <path d="M0 100 C 20 0 50 0 100 100 Z" fill="#EFE9E1" />
+             </svg>
+        </div>
+
+        <div class="max-w-4xl mx-auto text-center relative z-10 reveal-section">
+            <h2 class="font-display font-bold text-5xl mb-12">The 4 Cs of Research</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8 text-left">
+                <div class="bg-dark/20 backdrop-blur-lg border border-white/10 p-8 rounded-2xl hover:bg-dark/40 transition-colors">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="bg-mocha/20 text-mocha p-2 rounded-lg"><i class="ri-eye-line text-xl"></i></div>
+                        <h4 class="font-bold text-xl">Clear</h4>
+                    </div>
+                    <p class="text-white/70 text-sm">The research should be easy to understand.</p>
+                </div>
+
+                <div class="bg-dark/20 backdrop-blur-lg border border-white/10 p-8 rounded-2xl hover:bg-dark/40 transition-colors">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="bg-mocha/20 text-mocha p-2 rounded-lg"><i class="ri-checkbox-circle-line text-xl"></i></div>
+                        <h4 class="font-bold text-xl">Complete</h4>
+                    </div>
+                    <p class="text-white/70 text-sm">Cover all important parts and provide enough evidence.</p>
+                </div>
+
+                <div class="bg-dark/20 backdrop-blur-lg border border-white/10 p-8 rounded-2xl hover:bg-dark/40 transition-colors">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="bg-mocha/20 text-mocha p-2 rounded-lg"><i class="ri-check-double-line text-xl"></i></div>
+                        <h4 class="font-bold text-xl">Correct</h4>
+                    </div>
+                    <p class="text-white/70 text-sm">Use accurate facts and proper grammar.</p>
+                </div>
+
+                <div class="bg-dark/20 backdrop-blur-lg border border-white/10 p-8 rounded-2xl hover:bg-dark/40 transition-colors">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="bg-mocha/20 text-mocha p-2 rounded-lg"><i class="ri-scissors-cut-line text-xl"></i></div>
+                        <h4 class="font-bold text-xl">Concise</h4>
+                    </div>
+                    <p class="text-white/70 text-sm">Be brief. Include only important information.</p>
+                </div>
+            </div>
+
+            <div class="mt-20 pt-12 border-t border-white/10 reveal-section">
+                <h2 class="font-display font-bold text-3xl mb-6 text-cream">Personal Reflection</h2>
+                <p class="text-2xl text-beige/90 font-light max-w-3xl mx-auto leading-relaxed italic">
+                    "Learning about research skills has helped me to understand how to present information clearly and in an organized way. An introduction should explain the topic and the purpose. I learned the correct structure of research. These skills will help me to create research that is better and clearer."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-beige text-dark py-12 text-center">
+        <h2 class="font-display font-bold text-3xl mb-6">SA24610195 PS</h2>
+        <p class="max-w-md mx-auto text-dark/70 mb-8">
+"Thank you for reaching out to my portfolio. It represents my journey through the Professional Skills module in 2025."        </p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.15,
+                rootMargin: "0px"
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, observerOptions);
+
+            const revealElements = document.querySelectorAll('.reveal-section');
+            revealElements.forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>

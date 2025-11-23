@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Survival Task | Color Block Edition</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Syne:wght@400;500;700;800&display=swap" rel="stylesheet">
+    
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dark: '#322D29',
+                        wine: '#72383D',
+                        mocha: '#AC9C8D',
+                        beige: '#D1C7BD',
+                        lightgrey: '#D9D9D9',
+                        cream: '#EFE9E1',
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                        display: ['Syne', 'sans-serif'],
+                    },
+                    animation: {
+                        'marquee': 'marquee 25s linear infinite',
+                        'spin-slow': 'spin 12s linear infinite',
+                    },
+                    keyframes: {
+                        marquee: {
+                            '0%': { transform: 'translateX(0%)' },
+                            '100%': { transform: 'translateX(-100%)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .reveal-section {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal-section.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .hover-lift {
+            transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .hover-lift:hover {
+            transform: translateY(-8px) scale(1.02);
+        }
+        
+        .placeholder-box {
+            background-image: url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='100%25' height='100%25' fill='none' rx='20' ry='20' stroke='%23322D2933' stroke-width='2' stroke-dasharray='12%2c 12' stroke-dashoffset='0' stroke-linecap='square'/%3e%3c/svg%3e");
+            transition: all 0.3s ease;
+        }
+        .placeholder-box:hover {
+             background-image: url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='100%25' height='100%25' fill='none' rx='20' ry='20' stroke='%2372383D' stroke-width='3' stroke-dasharray='12%2c 12' stroke-dashoffset='0' stroke-linecap='square'/%3e%3c/svg%3e");
+             background-color: rgba(114, 56, 61, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-cream text-dark font-sans antialiased overflow-x-hidden">
+
+    <nav class="fixed top-6 left-1/2 -translate-x-1/2 z-50 bg-white/10 backdrop-blur-md border border-white/20 rounded-full px-6 py-3 flex items-center gap-6 shadow-xl">
+        <a href="#" class="font-display font-bold text-dark hover:text-wine transition-colors">Lesson 8</a>
+        <div class="h-4 w-px bg-dark/20"></div>
+        <a href="#intro" class="text-sm font-medium hover:text-wine transition-colors">Scenario</a>
+        <a href="#team" class="text-sm font-medium hover:text-wine transition-colors">Team</a>
+        <a href="#survival" class="text-sm font-medium hover:text-wine transition-colors">Survival Kit</a>
+    </nav>
+
+    <header id="intro" class="min-h-screen grid lg:grid-cols-2 relative overflow-hidden">
+        <div class="bg-dark text-cream flex flex-col justify-center p-12 lg:p-24 relative z-10">
+            <div class="mb-6 inline-block">
+                <span class="bg-mocha text-dark px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Professional Skills</span>
+            </div>
+            <h1 class="font-display font-extrabold text-6xl md:text-7xl leading-[0.9] mb-8">
+                Deserted <br/>
+                <span class="text-beige italic">Island</span> <br/>
+                Challenge
+            </h1>
+            <p class="text-lg text-white/60 max-w-md font-light leading-relaxed">
+                A test of teamwork and decision making. Stranded in the Pacific, we had to choose 8 items to survive.
+            </p>
+            <div class="mt-12">
+                <a href="#team" class="inline-flex items-center gap-2 bg-cream text-dark px-8 py-4 rounded-lg font-bold hover:bg-wine hover:text-cream transition-all duration-300">
+                    Meet the Survivors <i class="ri-arrow-down-line"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="bg-wine flex items-center justify-center relative overflow-hidden p-12 lg:p-24">
+            <div class="absolute w-[150%] h-[150%] border-[100px] border-white/5 rounded-full animate-spin-slow"></div>
+            
+            <div class="relative z-10 text-center">
+                <div class="bg-cream/10 backdrop-blur-sm border border-cream/20 p-8 rounded-2xl max-w-md mx-auto hover:bg-cream/20 transition-all duration-500 cursor-default hover-lift">
+                    <i class="ri-plane-line text-5xl text-beige mb-6 block"></i>
+                    <h2 class="font-display text-2xl font-bold text-cream mb-4">The Scenario</h2>
+                    <p class="text-beige/90">
+                        "Emergency landing. Deserted island. 16 items available. Only 8 can be chosen."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="bg-mocha text-dark py-4 overflow-hidden whitespace-nowrap border-y border-dark/10">
+        <div class="inline-block animate-marquee">
+            <span class="font-display font-bold text-2xl mx-8">TEAMWORK</span> • 
+            <span class="font-display font-bold text-2xl mx-8">DECISION MAKING</span> • 
+            <span class="font-display font-bold text-2xl mx-8">COMMUNICATION</span> • 
+            <span class="font-display font-bold text-2xl mx-8">SURVIVAL</span> • 
+            <span class="font-display font-bold text-2xl mx-8">TEAMWORK</span> • 
+            <span class="font-display font-bold text-2xl mx-8">DECISION MAKING</span> • 
+            <span class="font-display font-bold text-2xl mx-8">COMMUNICATION</span> • 
+            <span class="font-display font-bold text-2xl mx-8">SURVIVAL</span> • 
+            <span class="font-display font-bold text-2xl mx-8">TEAMWORK</span> • 
+            <span class="font-display font-bold text-2xl mx-8">DECISION MAKING</span> • 
+        </div>
+    </div>
+
+    <section id="team" class="py-24 px-6 md:px-12 lg:px-24 bg-cream">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12 reveal-section">
+                <h2 class="font-display font-bold text-5xl text-wine mb-4">Our Survival Team</h2>
+                <p class="text-xl text-dark/70">The group that worked together to make critical decisions.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-12 items-start">
+                
+                <div class="lg:col-span-5 reveal-section">
+                    <div class="h-[500px] w-full rounded-3xl overflow-hidden shadow-xl relative group">
+                        <img src="img/GrpImg.jpeg" alt="Our Survival Team" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 grid md:grid-cols-2 gap-4 reveal-section" style="transition-delay: 100ms;">
+                    <div class="bg-white p-4 rounded-xl shadow-sm border-l-4 border-mocha hover:translate-x-2 transition-transform">
+                        <h4 class="font-bold text-dark">E. T. Kamalenthiran</h4>
+                        <p class="text-xs text-dark/50 font-mono tracking-wider">SA24610095</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-xl shadow-sm border-l-4 border-dark hover:translate-x-2 transition-transform">
+                        <h4 class="font-bold text-dark">E. Komaharishian</h4>
+                        <p class="text-xs text-dark/50 font-mono tracking-wider">SA24610100</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-xl shadow-sm border-l-4 border-wine hover:translate-x-2 transition-transform">
+                        <h4 class="font-bold text-dark">J. Kishoore</h4>
+                        <p class="text-xs text-dark/50 font-mono tracking-wider">SA24610148</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-xl shadow-sm border-l-4 border-mocha hover:translate-x-2 transition-transform">
+                        <h4 class="font-bold text-dark">K. Kiruthigan</h4>
+                        <p class="text-xs text-dark/50 font-mono tracking-wider">SA24610190</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-xl shadow-sm border-l-4 border-dark hover:translate-x-2 transition-transform">
+                        <h4 class="font-bold text-dark">A. I. Nandasena</h4>
+                        <p class="text-xs text-dark/50 font-mono tracking-wider">SA24610157</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-xl shadow-sm border-l-4 border-wine hover:translate-x-2 transition-transform">
+                        <h4 class="font-bold text-dark">D. Dilrukshan</h4>
+                        <p class="text-xs text-dark/50 font-mono tracking-wider">SA24610214</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-xl shadow-sm border-l-4 border-mocha hover:translate-x-2 transition-transform">
+                        <h4 class="font-bold text-dark">I. D. Bambarendage</h4>
+                        <p class="text-xs text-dark/50 font-mono tracking-wider">SA24610163</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-xl shadow-sm border-l-4 border-dark hover:translate-x-2 transition-transform">
+                        <h4 class="font-bold text-dark">A. I. Piyumali</h4>
+                        <p class="text-xs text-dark/50 font-mono tracking-wider">SA24610165</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-xl shadow-sm border-l-4 border-wine hover:translate-x-2 transition-transform">
+                        <h4 class="font-bold text-dark">M. H. Malan</h4>
+                        <p class="text-xs text-dark/50 font-mono tracking-wider">SA24610077</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-xl shadow-sm border-l-4 border-mocha hover:translate-x-2 transition-transform">
+                        <h4 class="font-bold text-dark">W. A. S. N. D. Wickramarachchi</h4>
+                        <p class="text-xs text-dark/50 font-mono tracking-wider">SA24610195</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="survival" class="py-24 px-6 md:px-12 lg:px-24 bg-dark text-cream">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 reveal-section">
+                <span class="text-mocha uppercase tracking-widest font-bold text-sm">The 8 Chosen</span>
+                <h2 class="font-display font-bold text-5xl mt-2 text-white">Survival Kit</h2>
+                <p class="text-white/60 mt-4">We chose items that support food, water, safety, and basic survival needs.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <div class="bg-white/5 p-6 rounded-2xl border border-white/10 hover:bg-wine hover:border-wine transition-all group reveal-section">
+                    <i class="ri-flashlight-line text-3xl text-mocha group-hover:text-white mb-4 block"></i>
+                    <h3 class="font-bold text-xl mb-2">Solar Flashlight</h3>
+                    <p class="text-sm text-white/60 group-hover:text-white/90">Provides light at night without needing batteries.</p>
+                </div>
+
+                <div class="bg-white/5 p-6 rounded-2xl border border-white/10 hover:bg-wine hover:border-wine transition-all group reveal-section" style="transition-delay: 50ms;">
+                    <i class="ri-fire-line text-3xl text-mocha group-hover:text-white mb-4 block"></i>
+                    <h3 class="font-bold text-xl mb-2">Box of Matches</h3>
+                    <p class="text-sm text-white/60 group-hover:text-white/90">Helps with making fire for cooking, warmth, and signaling.</p>
+                </div>
+
+                <div class="bg-white/5 p-6 rounded-2xl border border-white/10 hover:bg-wine hover:border-wine transition-all group reveal-section" style="transition-delay: 100ms;">
+                    <i class="ri-first-aid-kit-line text-3xl text-mocha group-hover:text-white mb-4 block"></i>
+                    <h3 class="font-bold text-xl mb-2">First Aid Kit</h3>
+                    <p class="text-sm text-white/60 group-hover:text-white/90">Needed for treating injuries and preventing infection.</p>
+                </div>
+
+                <div class="bg-white/5 p-6 rounded-2xl border border-white/10 hover:bg-wine hover:border-wine transition-all group reveal-section" style="transition-delay: 150ms;">
+                    <i class="ri-knife-line text-3xl text-mocha group-hover:text-white mb-4 block"></i>
+                    <h3 class="font-bold text-xl mb-2">Pocket Knife</h3>
+                    <p class="text-sm text-white/60 group-hover:text-white/90">Useful tool for cutting, preparing food, and protection.</p>
+                </div>
+
+                <div class="bg-white/5 p-6 rounded-2xl border border-white/10 hover:bg-wine hover:border-wine transition-all group reveal-section" style="transition-delay: 200ms;">
+                    <i class="ri-restaurant-line text-3xl text-mocha group-hover:text-white mb-4 block"></i>
+                    <h3 class="font-bold text-xl mb-2">Energy Bars</h3>
+                    <p class="text-sm text-white/60 group-hover:text-white/90">Gives quick and reliable food for the first few days.</p>
+                </div>
+
+                <div class="bg-white/5 p-6 rounded-2xl border border-white/10 hover:bg-wine hover:border-wine transition-all group reveal-section" style="transition-delay: 250ms;">
+                    <i class="ri-anchor-line text-3xl text-mocha group-hover:text-white mb-4 block"></i>
+                    <h3 class="font-bold text-xl mb-2">Fishing Net</h3>
+                    <p class="text-sm text-white/60 group-hover:text-white/90">Helps catch fish for long-term food supply.</p>
+                </div>
+
+                <div class="bg-white/5 p-6 rounded-2xl border border-white/10 hover:bg-wine hover:border-wine transition-all group reveal-section" style="transition-delay: 300ms;">
+                    <i class="ri-drop-line text-3xl text-mocha group-hover:text-white mb-4 block"></i>
+                    <h3 class="font-bold text-xl mb-2">5L Water</h3>
+                    <p class="text-sm text-white/60 group-hover:text-white/90">Gives clean water until we find another water source.</p>
+                </div>
+
+                <div class="bg-white/5 p-6 rounded-2xl border border-white/10 hover:bg-wine hover:border-wine transition-all group reveal-section" style="transition-delay: 350ms;">
+                    <i class="ri-link-m text-3xl text-mocha group-hover:text-white mb-4 block"></i>
+                    <h3 class="font-bold text-xl mb-2">15m Rope</h3>
+                    <p class="text-sm text-white/60 group-hover:text-white/90">Useful for shelter, climbing, tying items, or rescue.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 md:px-12 lg:px-24 bg-wine text-cream relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
+             <svg viewBox="0 0 100 100" preserveAspectRatio="none" class="w-full h-full">
+                 <path d="M0 100 C 20 0 50 0 100 100 Z" fill="#EFE9E1" />
+             </svg>
+        </div>
+
+        <div class="max-w-4xl mx-auto relative z-10 reveal-section">
+            <h2 class="font-display font-bold text-4xl mb-12 text-center">Items Not Selected</h2>
+            
+            <div class="bg-dark/20 backdrop-blur-md border border-white/10 rounded-3xl p-8">
+                <ul class="grid md:grid-cols-2 gap-x-12 gap-y-6">
+                    <li class="flex items-start gap-3">
+                        <i class="ri-close-circle-line text-mocha mt-1"></i>
+                        <div>
+                            <strong class="block text-beige">Inflatable Raft</strong>
+                            <span class="text-white/60 text-sm">Not needed unless far from land.</span>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="ri-close-circle-line text-mocha mt-1"></i>
+                        <div>
+                            <strong class="block text-beige">Corporate Laptop</strong>
+                            <span class="text-white/60 text-sm">No use for survival or communication.</span>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="ri-close-circle-line text-mocha mt-1"></i>
+                        <div>
+                            <strong class="block text-beige">Map of the Pacific</strong>
+                            <span class="text-white/60 text-sm">Not helpful without a compass/location.</span>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="ri-close-circle-line text-mocha mt-1"></i>
+                        <div>
+                            <strong class="block text-beige">Satellite Phone</strong>
+                            <span class="text-white/60 text-sm">Damaged, likely wouldn't work.</span>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="ri-close-circle-line text-mocha mt-1"></i>
+                        <div>
+                            <strong class="block text-beige">Mirror</strong>
+                            <span class="text-white/60 text-sm">Useful for signals, but lower priority.</span>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="ri-close-circle-line text-mocha mt-1"></i>
+                        <div>
+                            <strong class="block text-beige">Tent (2 Person)</strong>
+                            <span class="text-white/60 text-sm">Too small for the whole group.</span>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="ri-close-circle-line text-mocha mt-1"></i>
+                        <div>
+                            <strong class="block text-beige">Laser Pointer</strong>
+                            <span class="text-white/60 text-sm">No survival purpose.</span>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="ri-close-circle-line text-mocha mt-1"></i>
+                        <div>
+                            <strong class="block text-beige">Company Flag</strong>
+                            <span class="text-white/60 text-sm">Not useful for survival or rescue.</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="mt-20 pt-12 border-t border-white/10 reveal-section text-center">
+                <h2 class="font-display font-bold text-3xl mb-6 text-cream">Personal Reflection</h2>
+                <p class="text-xl md:text-2xl text-beige/90 font-light max-w-4xl mx-auto leading-relaxed italic">
+                    "The survival activity taught me how important teamwork and communication are when making decisions under pressure. I realized that listening to others’ ideas helps the group choose better solutions. Working together to select the survival items showed me that different opinions can be useful, and that cooperation is essential in challenging situations. Overall, the task improved my problem-solving and reminded me how valuable team support is."
+                </p>
+            </div>
+        </div>
+    </section>
+
+   <footer class="bg-beige text-dark py-12 text-center">
+        <h2 class="font-display font-bold text-3xl mb-6">SA24610195 PS</h2>
+        <p class="max-w-md mx-auto text-dark/70 mb-8">
+"Thank you for reaching out to my portfolio. It represents my journey through the Professional Skills module in 2025."        </p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.15,
+                rootMargin: "0px"
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, observerOptions);
+
+            const revealElements = document.querySelectorAll('.reveal-section');
+            revealElements.forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Communication Etiquette | Color Block Edition</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Syne:wght@400;500;700;800&display=swap" rel="stylesheet">
+    
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dark: '#322D29',
+                        wine: '#72383D',
+                        mocha: '#AC9C8D',
+                        beige: '#D1C7BD',
+                        lightgrey: '#D9D9D9',
+                        cream: '#EFE9E1',
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                        display: ['Syne', 'sans-serif'],
+                    },
+                    animation: {
+                        'marquee': 'marquee 25s linear infinite',
+                        'spin-slow': 'spin 12s linear infinite',
+                    },
+                    keyframes: {
+                        marquee: {
+                            '0%': { transform: 'translateX(0%)' },
+                            '100%': { transform: 'translateX(-100%)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .reveal-section {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal-section.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .hover-lift {
+            transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .hover-lift:hover {
+            transform: translateY(-8px) scale(1.02);
+        }
+    </style>
+</head>
+<body class="bg-cream text-dark font-sans antialiased overflow-x-hidden">
+
+    <nav class="fixed top-6 left-1/2 -translate-x-1/2 z-50 bg-white/10 backdrop-blur-md border border-white/20 rounded-full px-6 py-3 flex items-center gap-6 shadow-xl">
+        <a href="#" class="font-display font-bold text-dark hover:text-wine transition-colors">Lesson 4</a>
+        <div class="h-4 w-px bg-dark/20"></div>
+        <a href="#intro" class="text-sm font-medium hover:text-wine transition-colors">Intro</a>
+        <a href="#email" class="text-sm font-medium hover:text-wine transition-colors">Email</a>
+        <a href="#telephone" class="text-sm font-medium hover:text-wine transition-colors">Phone</a>
+    </nav>
+
+    <header id="intro" class="min-h-screen grid lg:grid-cols-2 relative overflow-hidden">
+        <div class="bg-dark text-cream flex flex-col justify-center p-12 lg:p-24 relative z-10">
+            <div class="mb-6 inline-block">
+                <span class="bg-mocha text-dark px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Professional Skills</span>
+            </div>
+            <h1 class="font-display font-extrabold text-6xl md:text-7xl leading-[0.9] mb-8">
+                Email & <br/>
+                <span class="text-beige italic">Telephone</span> <br/>
+                Etiquette.
+            </h1>
+            <p class="text-lg text-white/60 max-w-md font-light leading-relaxed">
+                The art of behaving politely, professionally, and respectfully when communicating digitally or verbally.
+            </p>
+            <div class="mt-12">
+                <a href="#email" class="inline-flex items-center gap-2 bg-cream text-dark px-8 py-4 rounded-lg font-bold hover:bg-wine hover:text-cream transition-all duration-300">
+                    Explore Protocols <i class="ri-arrow-down-line"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="bg-wine flex items-center justify-center relative overflow-hidden p-12 lg:p-24">
+            <div class="absolute w-[150%] h-[150%] border-[100px] border-white/5 rounded-full animate-spin-slow"></div>
+            
+            <div class="relative z-10 text-center">
+                <div class="bg-cream/10 backdrop-blur-sm border border-cream/20 p-8 rounded-2xl max-w-md mx-auto hover:bg-cream/20 transition-all duration-500 cursor-default hover-lift">
+                    <i class="ri-customer-service-2-line text-5xl text-beige mb-6 block"></i>
+                    <h2 class="font-display text-3xl font-bold text-cream mb-4">Good Communication</h2>
+                    <p class="text-beige/90">
+                        "It helps to have good communication and to avoid misunderstandings."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="bg-mocha text-dark py-4 overflow-hidden whitespace-nowrap border-y border-dark/10">
+        <div class="inline-block animate-marquee">
+            <span class="font-display font-bold text-2xl mx-8">POLITE</span> • 
+            <span class="font-display font-bold text-2xl mx-8">PROFESSIONAL</span> • 
+            <span class="font-display font-bold text-2xl mx-8">RESPECTFUL</span> • 
+            <span class="font-display font-bold text-2xl mx-8">CALM</span> • 
+            <span class="font-display font-bold text-2xl mx-8">POLITE</span> • 
+            <span class="font-display font-bold text-2xl mx-8">PROFESSIONAL</span> • 
+            <span class="font-display font-bold text-2xl mx-8">RESPECTFUL</span> • 
+            <span class="font-display font-bold text-2xl mx-8">CALM</span> • 
+            <span class="font-display font-bold text-2xl mx-8">POLITE</span> • 
+            <span class="font-display font-bold text-2xl mx-8">PROFESSIONAL</span> • 
+        </div>
+    </div>
+
+    <section id="email" class="py-24 px-6 md:px-12 lg:px-24 bg-cream">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-16 reveal-section text-center">
+                <span class="text-wine uppercase tracking-widest font-bold text-sm">Digital Manners</span>
+                <h2 class="font-display font-bold text-5xl mt-2 text-dark">Email Protocol</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white p-8 rounded-3xl shadow-sm hover-lift reveal-section group">
+                    <div class="w-12 h-12 bg-wine/10 text-wine rounded-xl flex items-center justify-center mb-6 text-xl group-hover:bg-wine group-hover:text-white transition-colors">
+                        <i class="ri-mail-send-line"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-2xl mb-2">Subject Line</h3>
+                    <p class="text-dark/70 text-sm">Use a clear subject line that quickly shows what the email is about.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl shadow-sm hover-lift reveal-section group" style="transition-delay: 100ms;">
+                    <div class="w-12 h-12 bg-mocha/10 text-mocha rounded-xl flex items-center justify-center mb-6 text-xl group-hover:bg-mocha group-hover:text-white transition-colors">
+                        <i class="ri-user-smile-line"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-2xl mb-2">Polite Greeting</h3>
+                    <p class="text-dark/70 text-sm">Start with “Dear Sir/Madam” or “Dear Mr./Ms.”.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl shadow-sm hover-lift reveal-section group" style="transition-delay: 200ms;">
+                    <div class="w-12 h-12 bg-dark/10 text-dark rounded-xl flex items-center justify-center mb-6 text-xl group-hover:bg-dark group-hover:text-white transition-colors">
+                        <i class="ri-text-spacing"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-2xl mb-2">Simple & Clear</h3>
+                    <p class="text-dark/70 text-sm">Get to the main point quickly. Keep the message short and focused.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl shadow-sm hover-lift reveal-section group" style="transition-delay: 300ms;">
+                    <div class="w-12 h-12 bg-wine/10 text-wine rounded-xl flex items-center justify-center mb-6 text-xl group-hover:bg-wine group-hover:text-white transition-colors">
+                        <i class="ri-translate-2"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-2xl mb-2">Formal Language</h3>
+                    <p class="text-dark/70 text-sm">Avoid emojis or casual slang words. Be respectful in tone.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl shadow-sm hover-lift reveal-section group" style="transition-delay: 400ms;">
+                    <div class="w-12 h-12 bg-mocha/10 text-mocha rounded-xl flex items-center justify-center mb-6 text-xl group-hover:bg-mocha group-hover:text-white transition-colors">
+                        <i class="ri-edit-check-line"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-2xl mb-2">Check Grammar</h3>
+                    <p class="text-dark/70 text-sm">Review the email before sending to avoid spelling and grammar mistakes.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl shadow-sm hover-lift reveal-section group" style="transition-delay: 500ms;">
+                    <div class="w-12 h-12 bg-dark/10 text-dark rounded-xl flex items-center justify-center mb-6 text-xl group-hover:bg-dark group-hover:text-white transition-colors">
+                        <i class="ri-logout-circle-r-line"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-2xl mb-2">Proper Closing</h3>
+                    <p class="text-dark/70 text-sm">End with “Thank you”, “Best regards” or “Sincerely” followed by your name.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="telephone" class="py-24 px-6 md:px-12 lg:px-24 bg-dark text-cream">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-12">
+                
+                <div class="bg-mocha text-dark p-10 rounded-3xl reveal-section hover-lift flex flex-col justify-center">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="bg-white/20 p-3 rounded-full"><i class="ri-share-forward-line text-2xl"></i></div>
+                        <h3 class="font-display font-bold text-3xl">Forwarding Rules</h3>
+                    </div>
+                    
+                    <ul class="space-y-4">
+                        <li class="bg-white/10 p-4 rounded-xl flex items-start gap-3">
+                            <i class="ri-checkbox-circle-fill mt-1"></i>
+                            <span>Forward only if necessary.</span>
+                        </li>
+                        <li class="bg-white/10 p-4 rounded-xl flex items-start gap-3">
+                            <i class="ri-close-circle-fill mt-1"></i>
+                            <span>Remove unwanted personal details.</span>
+                        </li>
+                        <li class="bg-white/10 p-4 rounded-xl flex items-start gap-3">
+                            <i class="ri-chat-3-fill mt-1"></i>
+                            <span>Add a short message explaining the reason.</span>
+                        </li>
+                        <li class="bg-white/10 p-4 rounded-xl flex items-start gap-3">
+                            <i class="ri-lock-2-fill mt-1"></i>
+                            <span>Respect privacy (avoid sharing confidential info).</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-wine text-cream p-10 rounded-3xl reveal-section hover-lift flex flex-col justify-center" style="transition-delay: 200ms;">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="bg-white/20 p-3 rounded-full"><i class="ri-phone-line text-2xl"></i></div>
+                        <h3 class="font-display font-bold text-3xl">Telephone Etiquette</h3>
+                    </div>
+
+                    <div class="space-y-6">
+                        <div>
+                            <h4 class="font-bold text-beige text-lg mb-1">Answering</h4>
+                            <p class="text-white/70 text-sm">Answer politely and introduce yourself first.</p>
+                        </div>
+                        <div class="h-px bg-white/10"></div>
+                        
+                        <div>
+                            <h4 class="font-bold text-beige text-lg mb-1">Speaking & Listening</h4>
+                            <p class="text-white/70 text-sm">Speak clearly and in a calm manner. Listen before talking.</p>
+                        </div>
+                        <div class="h-px bg-white/10"></div>
+
+                        <div>
+                            <h4 class="font-bold text-beige text-lg mb-1">On Hold</h4>
+                            <p class="text-white/70 text-sm">Ask permission before putting the call on hold.</p>
+                        </div>
+                        <div class="h-px bg-white/10"></div>
+
+                        <div>
+                            <h4 class="font-bold text-beige text-lg mb-1">Ending</h4>
+                            <p class="text-white/70 text-sm">End politely with “Thank you” or “Have a nice day”.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 md:px-12 lg:px-24 bg-wine text-cream relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
+             <svg viewBox="0 0 100 100" preserveAspectRatio="none" class="w-full h-full">
+                 <path d="M0 100 C 20 0 50 0 100 100 Z" fill="#EFE9E1" />
+             </svg>
+        </div>
+
+        <div class="max-w-4xl mx-auto text-center relative z-10 reveal-section">
+            <h2 class="font-display font-bold text-4xl mb-8">Personal Reflection</h2>
+            <div class="bg-dark/20 backdrop-blur-md border border-white/10 p-10 rounded-3xl">
+                <i class="ri-double-quotes-l text-4xl text-mocha mb-4 block"></i>
+                <p class="text-xl md:text-2xl text-beige/90 font-light leading-relaxed italic">
+                    "Through this lesson I learned how important it is to be polite and clear when communicating. Simple things like using proper greetings, speaking clearly, and showing respect can make a big difference. These skills help me to avoid misunderstandings and be professional when building relationships with others."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-beige text-dark py-12 text-center">
+        <h2 class="font-display font-bold text-3xl mb-6">SA24610195 PS</h2>
+        <p class="max-w-md mx-auto text-dark/70 mb-8">
+"Thank you for reaching out to my portfolio. It represents my journey through the Professional Skills module in 2025."        </p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.15,
+                rootMargin: "0px"
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, observerOptions);
+
+            const revealElements = document.querySelectorAll('.reveal-section');
+            revealElements.forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project Proposal | Color Block Edition</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Syne:wght@400;500;700;800&display=swap" rel="stylesheet">
+    
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dark: '#322D29',
+                        wine: '#72383D',
+                        mocha: '#AC9C8D',
+                        beige: '#D1C7BD',
+                        lightgrey: '#D9D9D9',
+                        cream: '#EFE9E1',
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                        display: ['Syne', 'sans-serif'],
+                    },
+                    animation: {
+                        'marquee': 'marquee 25s linear infinite',
+                        'spin-slow': 'spin 12s linear infinite',
+                    },
+                    keyframes: {
+                        marquee: {
+                            '0%': { transform: 'translateX(0%)' },
+                            '100%': { transform: 'translateX(-100%)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .reveal-section {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal-section.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .hover-lift {
+            transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .hover-lift:hover {
+            transform: translateY(-8px) scale(1.02);
+        }
+    </style>
+</head>
+<body class="bg-cream text-dark font-sans antialiased overflow-x-hidden">
+
+    <nav class="fixed top-6 left-1/2 -translate-x-1/2 z-50 bg-white/10 backdrop-blur-md border border-white/20 rounded-full px-6 py-3 flex items-center gap-6 shadow-xl">
+        <a href="#" class="font-display font-bold text-dark hover:text-wine transition-colors">Lesson 7</a>
+        <div class="h-4 w-px bg-dark/20"></div>
+        <a href="#intro" class="text-sm font-medium hover:text-wine transition-colors">Intro</a>
+        <a href="#structure" class="text-sm font-medium hover:text-wine transition-colors">Types</a>
+        <a href="#writing" class="text-sm font-medium hover:text-wine transition-colors">Writing</a>
+        <a href="#steps" class="text-sm font-medium hover:text-wine transition-colors">Steps</a>
+    </nav>
+
+    <header id="intro" class="min-h-screen grid lg:grid-cols-2 relative overflow-hidden">
+        <div class="bg-dark text-cream flex flex-col justify-center p-12 lg:p-24 relative z-10">
+            <div class="mb-6 inline-block">
+                <span class="bg-mocha text-dark px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Professional Skills</span>
+            </div>
+            <h1 class="font-display font-extrabold text-6xl md:text-7xl leading-[0.9] mb-8">
+                Project <br/>
+                <span class="text-beige italic">Proposal</span> <br/>
+                Writing.
+            </h1>
+            <p class="text-lg text-white/60 max-w-md font-light leading-relaxed">
+                A formal document used to persuade stakeholders to approve a project. It describes an issue, the suggested fix, and the implementation strategy.
+            </p>
+            <div class="mt-12">
+                <a href="#basics" class="inline-flex items-center gap-2 bg-cream text-dark px-8 py-4 rounded-lg font-bold hover:bg-wine hover:text-cream transition-all duration-300">
+                    Start Learning <i class="ri-arrow-down-line"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="bg-wine flex items-center justify-center relative overflow-hidden p-12 lg:p-24">
+            <div class="absolute w-[150%] h-[150%] border-[100px] border-white/5 rounded-full animate-spin-slow"></div>
+            
+            <div class="relative z-10 text-center">
+                <div class="bg-cream/10 backdrop-blur-sm border border-cream/20 p-8 rounded-2xl max-w-md mx-auto hover:bg-cream/20 transition-all duration-500 cursor-default hover-lift">
+                    <i class="ri-file-list-3-line text-5xl text-beige mb-6 block"></i>
+                    <h2 class="font-display text-3xl font-bold text-cream mb-4">Persuade & Approve</h2>
+                    <p class="text-beige/90">
+                        "Attempts to get the reader to accept the writer’s ideas."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="bg-mocha text-dark py-4 overflow-hidden whitespace-nowrap border-y border-dark/10">
+        <div class="inline-block animate-marquee">
+            <span class="font-display font-bold text-2xl mx-8">PLANNING</span> • 
+            <span class="font-display font-bold text-2xl mx-8">STRATEGY</span> • 
+            <span class="font-display font-bold text-2xl mx-8">SOLUTION</span> • 
+            <span class="font-display font-bold text-2xl mx-8">FEASIBILITY</span> • 
+            <span class="font-display font-bold text-2xl mx-8">PLANNING</span> • 
+            <span class="font-display font-bold text-2xl mx-8">STRATEGY</span> • 
+            <span class="font-display font-bold text-2xl mx-8">SOLUTION</span> • 
+            <span class="font-display font-bold text-2xl mx-8">FEASIBILITY</span> • 
+            <span class="font-display font-bold text-2xl mx-8">PLANNING</span> • 
+            <span class="font-display font-bold text-2xl mx-8">STRATEGY</span> • 
+        </div>
+    </div>
+
+    <section id="basics" class="py-24 px-6 md:px-12 lg:px-24 bg-cream">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-12 gap-12">
+                <div class="lg:col-span-5 reveal-section">
+                    <h2 class="font-display font-bold text-5xl text-wine mb-8">What is a Project?</h2>
+                    <p class="text-xl text-dark/70 mb-8 leading-relaxed">
+                        A project is a task or scheme that requires a large amount of time, effort, and planning to complete.
+                    </p>
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border-l-4 border-mocha">
+                        <h4 class="font-bold text-dark text-lg mb-2">The Prerequisite</h4>
+                        <p class="text-dark/60 text-sm">To do a project, one has to first prepare a <strong>Project Proposal</strong>.</p>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 grid md:grid-cols-2 gap-6">
+                    <div class="bg-dark p-8 rounded-3xl text-cream hover-lift reveal-section" style="transition-delay: 100ms;">
+                        <i class="ri-lightbulb-flash-line text-4xl text-mocha mb-4"></i>
+                        <h3 class="font-display font-bold text-2xl mb-2">Purpose</h3>
+                        <p class="text-white/60 text-sm">Ranging from construction to solving specific problems. The goal is acceptance of ideas.</p>
+                    </div>
+                    <div class="bg-mocha p-8 rounded-3xl text-dark hover-lift reveal-section" style="transition-delay: 200ms;">
+                        <i class="ri-shake-hands-line text-4xl text-white mb-4"></i>
+                        <h3 class="font-display font-bold text-2xl mb-2">Persuasion</h3>
+                        <p class="text-dark/80 text-sm">Used to persuade stakeholders to approve the project by describing the issue and fix.</p>
+                    </div>
+                    <div class="md:col-span-2 bg-beige p-8 rounded-3xl text-dark hover-lift reveal-section" style="transition-delay: 300ms;">
+                        <div class="flex flex-col md:flex-row items-center gap-6">
+                            <div class="bg-white p-4 rounded-2xl shadow-sm">
+                                <i class="ri-flow-chart text-3xl text-wine"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-display font-bold text-2xl mb-2">Core Components</h3>
+                                <p class="text-dark/70">Describe the Issue • Suggest a Fix • Outline Implementation Strategy</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="structure" class="py-24 px-6 md:px-12 lg:px-24 bg-dark text-cream">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 reveal-section">
+                <span class="text-mocha uppercase tracking-widest font-bold text-sm">Proposal Types</span>
+                <h2 class="font-display font-bold text-5xl mt-2 text-white">Internal vs External</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <div class="bg-wine p-10 rounded-3xl reveal-section hover-lift flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-6">
+                            <i class="ri-building-4-line text-3xl text-mocha"></i>
+                            <h3 class="font-display font-bold text-3xl">Internal</h3>
+                        </div>
+                        <ul class="space-y-4">
+                            <li class="bg-white/10 p-4 rounded-xl text-sm">
+                                <strong>Example 1:</strong> Convincing a university department to start a new course on digital marketing.
+                            </li>
+                            <li class="bg-white/10 p-4 rounded-xl text-sm">
+                                <strong>Example 2:</strong> Request additional funding from management to buy new lab equipment.
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="mt-8 pt-6 border-t border-white/20">
+                        <h4 class="text-beige font-bold mb-2 text-sm uppercase tracking-wider">Structure</h4>
+                        <p class="text-white/70 text-sm">Identify Problem → Propose Solution → Implementation Feasibility</p>
+                    </div>
+                </div>
+
+                <div class="bg-mocha text-dark p-10 rounded-3xl reveal-section hover-lift flex flex-col justify-between" style="transition-delay: 200ms;">
+                    <div>
+                        <div class="flex items-center gap-3 mb-6">
+                            <i class="ri-global-line text-3xl text-white"></i>
+                            <h3 class="font-display font-bold text-3xl">External</h3>
+                        </div>
+                        <ul class="space-y-4">
+                            <li class="bg-white/30 p-4 rounded-xl text-sm">
+                                <strong>Example 1:</strong> Bidding to design a website for a local business.
+                            </li>
+                            <li class="bg-white/30 p-4 rounded-xl text-sm">
+                                <strong>Example 2:</strong> Suggesting a partnership with another university for a joint research project.
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="mt-8 pt-6 border-t border-dark/10">
+                        <h4 class="text-white font-bold mb-2 text-sm uppercase tracking-wider">Structure</h4>
+                        <p class="text-dark/80 text-sm">Executive Summary → Management Section → Financial Section</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="writing" class="py-24 px-6 md:px-12 lg:px-24 bg-wine text-cream relative overflow-hidden">
+        <div class="max-w-5xl mx-auto relative z-10 reveal-section">
+            <h2 class="font-display font-bold text-5xl mb-12 text-center">Writing Elements</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-dark/20 backdrop-blur-lg border border-white/10 p-10 rounded-3xl hover:bg-dark/40 transition-colors">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="bg-cream text-dark p-3 rounded-xl"><i class="ri-article-line text-2xl"></i></div>
+                        <h3 class="font-display font-bold text-3xl">Introduction</h3>
+                    </div>
+                    <p class="text-white/80 mb-4 font-medium">Includes:</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-white/10 px-3 py-1 rounded-full text-sm">Purpose</span>
+                        <span class="bg-white/10 px-3 py-1 rounded-full text-sm">Credibility</span>
+                        <span class="bg-white/10 px-3 py-1 rounded-full text-sm">Problem Definition</span>
+                        <span class="bg-white/10 px-3 py-1 rounded-full text-sm">Significance</span>
+                        <span class="bg-white/10 px-3 py-1 rounded-full text-sm">Solution</span>
+                    </div>
+                </div>
+
+                <div class="bg-dark/20 backdrop-blur-lg border border-white/10 p-10 rounded-3xl hover:bg-dark/40 transition-colors">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="bg-mocha text-dark p-3 rounded-xl"><i class="ri-discuss-line text-2xl"></i></div>
+                        <h3 class="font-display font-bold text-3xl">Discussion</h3>
+                    </div>
+                    <p class="text-white/80 mb-4 font-medium">Focuses on:</p>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3 bg-white/5 p-3 rounded-lg">
+                            <i class="ri-error-warning-line text-mocha"></i> Problem
+                        </li>
+                        <li class="flex items-center gap-3 bg-white/5 p-3 rounded-lg">
+                            <i class="ri-checkbox-circle-line text-mocha"></i> Solution
+                        </li>
+                        <li class="flex items-center gap-3 bg-white/5 p-3 rounded-lg">
+                            <i class="ri-map-pin-line text-mocha"></i> Context
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="steps" class="py-24 px-6 md:px-12 lg:px-24 bg-dark text-cream border-t border-white/5">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 reveal-section">
+                <span class="text-mocha uppercase tracking-widest font-bold text-sm">The Blueprint</span>
+                <h2 class="font-display font-bold text-5xl mt-2 text-white">How to Write a Proposal</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white/5 p-8 rounded-3xl border border-white/10 hover-lift reveal-section">
+                    <span class="text-wine font-bold text-4xl mb-4 block">01</span>
+                    <h3 class="font-display font-bold text-2xl mb-3 text-cream">Title Page</h3>
+                    <p class="text-white/70 text-sm">Include project title, name/organization, date, and recipient.</p>
+                </div>
+
+                <div class="bg-white/5 p-8 rounded-3xl border border-white/10 hover-lift reveal-section" style="transition-delay: 100ms;">
+                    <span class="text-wine font-bold text-4xl mb-4 block">02</span>
+                    <h3 class="font-display font-bold text-2xl mb-3 text-cream">Abstract</h3>
+                    <p class="text-white/70 text-sm">Summary (5–8 lines) explaining problem, activities, and goals.</p>
+                </div>
+
+                <div class="bg-white/5 p-8 rounded-3xl border border-white/10 hover-lift reveal-section" style="transition-delay: 200ms;">
+                    <span class="text-wine font-bold text-4xl mb-4 block">03</span>
+                    <h3 class="font-display font-bold text-2xl mb-3 text-cream">Background</h3>
+                    <p class="text-white/70 text-sm">Describe the social/environmental situation using simple facts or data.</p>
+                </div>
+
+                <div class="md:col-span-2 bg-wine p-8 rounded-3xl hover-lift reveal-section">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span class="text-mocha font-bold text-4xl mb-4 block">04</span>
+                            <h3 class="font-display font-bold text-2xl mb-3 text-cream">Problem Statement</h3>
+                            <p class="text-white/80">Explain the main issue. Why is it a problem? Who is affected? What might happen if it is not solved?</p>
+                        </div>
+                        <i class="ri-alert-line text-5xl text-mocha opacity-50"></i>
+                    </div>
+                </div>
+
+                <div class="bg-cream text-dark p-8 rounded-3xl hover-lift reveal-section">
+                    <span class="text-wine font-bold text-4xl mb-4 block">05</span>
+                    <h3 class="font-display font-bold text-2xl mb-3">Objectives</h3>
+                    <p class="text-dark/70 text-sm mb-2">Clear and measurable.</p>
+                    <ul class="list-disc list-inside text-xs font-medium text-dark/60 space-y-1">
+                        <li>Improve water supply for 500 families</li>
+                        <li>Reduce plastic waste by 30%</li>
+                    </ul>
+                </div>
+
+                <div class="bg-mocha text-dark p-8 rounded-3xl hover-lift reveal-section">
+                    <span class="text-white font-bold text-4xl mb-4 block">06</span>
+                    <h3 class="font-display font-bold text-2xl mb-3">Activities</h3>
+                    <p class="text-dark/80 text-sm">Step-by-step: Conduct survey, Purchase materials, Train volunteers, Implement actions.</p>
+                </div>
+
+                <div class="bg-white/5 p-8 rounded-3xl border border-white/10 hover-lift reveal-section">
+                    <span class="text-wine font-bold text-4xl mb-4 block">07</span>
+                    <h3 class="font-display font-bold text-2xl mb-3 text-cream">Timeline</h3>
+                    <p class="text-white/70 text-sm">Show how long the project will take (weeks/months).</p>
+                </div>
+
+                <div class="bg-white/5 p-8 rounded-3xl border border-white/10 hover-lift reveal-section">
+                    <span class="text-wine font-bold text-4xl mb-4 block">08</span>
+                    <h3 class="font-display font-bold text-2xl mb-3 text-cream">Resources</h3>
+                    <p class="text-white/70 text-sm">Explain the human, financial, and material resources required.</p>
+                </div>
+
+                <div class="md:col-span-2 bg-beige text-dark p-8 rounded-3xl hover-lift reveal-section">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span class="text-wine font-bold text-4xl mb-4 block">09</span>
+                            <h3 class="font-display font-bold text-2xl mb-3">Budget</h3>
+                            <p class="text-dark/80">Breakdown of costs: materials, transport, staff, equipment.</p>
+                        </div>
+                        <i class="ri-money-dollar-circle-line text-5xl text-wine opacity-50"></i>
+                    </div>
+                </div>
+
+                <div class="bg-white/5 p-8 rounded-3xl border border-white/10 hover-lift reveal-section">
+                    <span class="text-wine font-bold text-4xl mb-4 block">10</span>
+                    <h3 class="font-display font-bold text-2xl mb-3 text-cream">Expected Results</h3>
+                    <p class="text-white/70 text-sm">Describe what positive changes will happen after the project.</p>
+                </div>
+
+                <div class="md:col-span-3 bg-dark border border-dashed border-white/20 p-6 rounded-3xl hover-lift reveal-section flex flex-col md:flex-row items-center justify-between gap-4">
+                    <div class="flex items-center gap-4">
+                        <span class="text-wine font-bold text-2xl">11</span>
+                        <h3 class="font-display font-bold text-xl text-cream">Annexes (Optional)</h3>
+                    </div>
+                    <div class="flex gap-4 text-sm text-white/50 uppercase tracking-widest font-bold">
+                        <span>Maps</span> • <span>Charts</span> • <span>CVs</span> • <span>Photos</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="mt-20 pt-12 border-t border-white/10 reveal-section">
+                <h2 class="font-display font-bold text-3xl mb-6 text-cream text-center">Personal Reflection</h2>
+                <p class="text-2xl text-beige/90 font-light max-w-4xl mx-auto leading-relaxed italic text-center">
+                    "According to this session, we learnt about Project proposals. What is a project? What is a project proposal, types of proposal, writing a proposal, and purposes. Now I understand how to create a proposal, and things to include. Also how to present it."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-beige text-dark py-12 text-center">
+        <h2 class="font-display font-bold text-3xl mb-6">SA24610195 PS</h2>
+        <p class="max-w-md mx-auto text-dark/70 mb-8">
+"Thank you for reaching out to my portfolio. It represents my journey through the Professional Skills module in 2025."        </p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.15,
+                rootMargin: "0px"
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, observerOptions);
+
+            const revealElements = document.querySelectorAll('.reveal-section');
+            revealElements.forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>
